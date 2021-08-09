@@ -1,6 +1,6 @@
 ## PlasticNet Video Demonstrations
 
-Video demos of object detection by our two best PlasticNet models:
+Below are two video demonstrations of our best PlasticNet Models!
 
 YOLOv4 9 class v3 PlasticNet Demo:
 
