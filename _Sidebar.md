@@ -17,7 +17,6 @@
       </ul>
     <li><a href="https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client">Utilizing the PlasticNet Command Line Client</a></li>
       <ul>
-          <li><a href="https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client#plasticnet-command-line-client-demo-video">Command Line Client Demo Video</a></li>
           <li><a href="https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client#instructions">Instructions</a></li>
           <li><a href="https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client#set-model">Set Model</a></li>
           <li><a href="https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client#partition-dataset">Partition Dataset</a></li>
