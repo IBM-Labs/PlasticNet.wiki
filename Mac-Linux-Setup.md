@@ -12,7 +12,7 @@ Once you have completed this, clone PlasticNet in the location of your choice an
 python setup.py
 ```
 
-After this has completed successfully, if you are on MacOS, you can restart your terminal session and run PlasticNet to enter the CLI (instructions found [here](https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client)), or you can follow the instructions on [Using PlasticNet without the CLI](https://github.com/IBM/PlasticNet/wiki/Using-PlasticNet-Without-the-CLI) to run the Python Scripts Directly. 
+After this has completed successfully, if you are on MacOS, you can restart your terminal session and run PlasticNet to enter the CLI ([Utilizing the PlasticNet CLI](https://github.com/IBM/PlasticNet/wiki/Utilizing-the-PlasticNet-Command-Line-Client)), or you can follow the instructions on [Using PlasticNet without the CLI](https://github.com/IBM/PlasticNet/wiki/Using-PlasticNet-Without-the-CLI) to run the Python Scripts Directly. 
 
 If you are on Linux, you will need to run the command line interface script directly. 
 Run the following command to launch the CLI.
