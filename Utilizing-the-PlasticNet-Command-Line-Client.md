@@ -41,7 +41,7 @@ To partition your dataset for a YOLO model, you just need to make sure your data
 ## Prepare Training
 This function is used to download a model from our Model Zoo and configure its paths in the pipeline file for training (if using TensorFlow). 
 
-For YOLO, the prepare_training will download the specified conv file and move it to your main darknet directory, and it will partition the dataset that you have in your darknet/data/obj into train/test splits. After you download your desired pre-trained weights, you will need to run through the **YOLO configuration and Makefile steps**, which can be found in our wiki [here](https://github.ibm.com/spacetech-interns/PlasticNet/wiki/Using-PlasticNet-Without-the-CLI#downloading-a-pretrained-yolov4-plasticnet-model-and-configuring-its-pipeline-files). Once you have completed those steps, then you can move on to training your model. 
+For YOLO, the prepare_training will download the specified conv file and move it to your main darknet directory, and it will partition the dataset that you have in your darknet/data/obj into train/test splits. After you download your desired pre-trained weights, you will need to run through the **YOLO configuration and Makefile steps**, which can be found in our wiki [here](https://github.com/IBM/PlasticNet/wiki/Using-PlasticNet-Without-the-CLI#downloading-a-pretrained-yolov4-plasticnet-model-and-configuring-its-pipeline-files). Once you have completed those steps, then you can move on to training your model. 
 
 Please note that if you are using YOLO for transfer learning, you need to specify a .conv file from the model zoo for training to be successful. 
 
