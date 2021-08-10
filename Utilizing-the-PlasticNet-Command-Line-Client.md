@@ -50,7 +50,7 @@ USAGE:
 prepare_training (t for TensorFlow, y for Yolo) (tensorflow or yolo model conv file name) [OPTIONAL: number of classes. Default is 9]
 ```
 
-NOTE: If you are unsure of what model to download, visit the [Model Zoo](https://github.ibm.com/spacetech-interns/PlasticNet/wiki/PlasticNet-Model-Zoo-Metrics) which has information about the pretrained models and their losses, as well as their names. You can also do `help prepare_training` to get a full list of the available models. 
+NOTE: If you are unsure of what model to download, visit the [Model Zoo & Metrics](https://github.com/IBM/PlasticNet/wiki/PlasticNet-Model-Zoo-Metrics) page which has information about the pretrained models and their losses, as well as their names. You can also do `help prepare_training` to get a full list of the available models. 
 
 
 ## Train Model
