@@ -2,6 +2,7 @@
     <li><a href="https://github.com/IBM/PlasticNet/wiki">Home</a></li>
     <li><a href="https://github.com/IBM/PlasticNet/wiki/Mac-Linux-Setup">Mac/Linux Setup</a></li>
     <li><a href="https://github.com/IBM/PlasticNet/wiki/PlasticNet-Model-Zoo-Metrics">PlasticNet Model Zoo Metrics</a></li>
+    <li><a href="https://github.com/IBM/PlasticNet/wiki/Class-Guide">PlasticNet Class Guide</a></li>
     <li><a href="https://github.com/IBM/PlasticNet/wiki/PlasticNet-Video-&-Image-Demo">PlasticNet Video and Image Demo</a></li>
     <li><a href="https://github.com/IBM/PlasticNet/wiki/Using-PlasticNet-Without-the-CLI">Using PlasticNet without the CLI</a>
       <ul>
