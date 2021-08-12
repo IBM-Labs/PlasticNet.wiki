@@ -3,7 +3,7 @@
 **For pre-trained weights to train a PlasticNet model from scratch, see the bottom of this page!**
 
 ### TensorFlow Models
-* [PlasticNet EfficientDET D1 **9 classes**640x640](https://plasticnet-models.s3.us.cloud-object-storage.appdomain.cloud/efficientdet_d1_640x640_9classes_v2.tar.gz)
+* ***RECOMMENDED*** [PlasticNet EfficientDET D1 **9 classes**640x640](https://plasticnet-models.s3.us.cloud-object-storage.appdomain.cloud/efficientdet_d1_640x640_9classes_v2.tar.gz)
 
    Model File Name: efficientdet_d1_640x640_9classes_v2
 
@@ -92,7 +92,7 @@
 
 ### YOLO Models
 
-* ***Best YOLO Model*** **PlasticNet YOLO 9 Classes 448x448 v3**
+* ***RECOMMENDED*** **PlasticNet YOLO 9 Classes 448x448 v3**
 
    Conv File Name (for transfer learning, click to download): [yolo9class448x448v3.conv.81](https://plasticnet-models.s3.us.cloud-object-storage.appdomain.cloud/yolo9class448x448v3.conv.81.tar.gz)
    
