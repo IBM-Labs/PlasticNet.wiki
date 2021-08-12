@@ -1,4 +1,4 @@
-**NOTE:** Before installing anything with PlasticNet, you will need to have installed Protobufs: you can do so here: https://github.com/protocolbuffers/protobuf/releases
+**NOTE:** Before installing anything with PlasticNet, you will need to have installed Protobufs. You can install protobufs from here: https://github.com/protocolbuffers/protobuf/releases
 
 Download the correct version for your Operating System, then extract the zip. Add this directory to your system path so that the protoc command is recognized. 
 
@@ -7,8 +7,8 @@ If you wish to forego using the CLI and only use the python scripts, this wiki p
 To get a model to run from start to finish, you will have to do the following steps:
 * Download a Pretrained Model & Configure its Pipeline File
 * Partition your Data into Test & Train sets 
-* Generate a CSV from your Test & Train XML Sets (TensorFlow)
-* Generate TF Record Files from your CSV Files (TensorFlow)
+* Generate a CSV from your Test & Train XML Sets (TensorFlow Only)
+* Generate TF Record Files from your CSV Files (TensorFlow Only)
 * Begin Training
 * Export the Model when Training is Complete
 * Test the Model with Images, Video, or Webcam to validate your model
@@ -53,7 +53,7 @@ Export your python PATH. On Mac/Linux, run the following:
 export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/sli
 ```
 
-In this second command, you will want to ```cd ..``` and ```pwd``` to get the path to the models directory. You can copy paste it in the second command, replacing `/path/to/models` with your path to the models directory.
+Before running the following command, you will want to ```cd ..``` and ```pwd``` to get the path to the models directory. You can copy paste it in the second command, replacing `/path/to/models` with your path to the models directory.
  
 ```bash
 export PYTHONPATH=$PYTHONPATH:/path/to/models
@@ -244,7 +244,7 @@ I0802 13:41:51.557678 140033896219008 model_lib_v2.py:701] {‘Loss/BoxClassifie
  ‘Loss/RPNLoss/objectness_loss’: 0.05993971,
  ‘Loss/regularization_loss’: 0.0,
  ‘Loss/total_loss’: 0.63053286,
- ‘learning_rate’: 0.08}
+ ‘learning_rate’: 0.0023}
 ```
 
 To get the most out of tensorflow, it's highly recommended that you use TensorBoard to monitor the training process so you can decide when to stop the training. 
