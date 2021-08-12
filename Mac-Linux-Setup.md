@@ -1,6 +1,6 @@
 ## Mac/Linux Setup
 
-Due to the nature of TensorFlow installation, PlasticNet currently only supports UNIX environments. For more information, look at the FAQ.
+Due to the nature of TensorFlow installation, PlasticNet currently only supports UNIX environments. For more information, [check out the FAQ](https://github.com/IBM/PlasticNet/wiki/FAQ). 
 
 To set up PlasticNet on your local mac or linux machine, you will first need to install protobufs:  https://github.com/protocolbuffers/protobuf/releases
 
